@@ -378,8 +378,7 @@ footer.site .rights { margin-top: 6px; font-size: 0.85em; opacity: 0.8; }
 .tag.poster { background: #1d1b22; color: #ffc72c; }
 article.poster { border-top: 8px solid #ffc72c; }
 article.poster .title-art { display: block; width: min(100%, 460px); margin: 6px auto 2px; border-radius: 14px; transform: rotate(-1.2deg); box-shadow: var(--shadow); }
-article.poster h1 { text-align: center; font-size: clamp(22px, 4.4vw, 30px); margin-top: 16px; }
-article.poster .byline, article.poster .lang-switch, article.poster .reactions.top { justify-content: center; text-align: center; }
+article.poster h1 { margin-top: 16px; }
 .poster-hero { margin: 26px -10px 8px; }
 .poster-hero img { width: 100%; border-radius: 14px; border: 6px solid #1d1b22; box-shadow: var(--shadow); display: block; }
 .poster-hero figcaption { text-align: center; color: var(--muted); font-size: 15px; margin-top: 10px; }
@@ -403,11 +402,9 @@ article .body .pz h2 { font-family: 'Sniglet', 'Fredoka', sans-serif; font-size:
 /* ── Art pages: 그림이 주인공 ─────────────────────────────── */
 .tag.art { background: var(--pink); }
 article.art { border-top: 8px solid var(--pink); }
-article.art h1 { text-align: center; }
-article.art .byline, article.art .lang-switch, article.art .reactions.top { justify-content: center; text-align: center; }
 .art-piece { margin: 34px -10px 0; }
 .art-piece a { display: block; }
 .art-piece img { width: 100%; display: block; border-radius: 14px; box-shadow: var(--shadow); background: #fff; }
 .art-piece figcaption { text-align: center; color: var(--muted); font-size: 15px; font-style: italic; margin-top: 10px; }
 .art-piece.tilt-l img { transform: rotate(-0.8deg); } .art-piece.tilt-r img { transform: rotate(0.8deg); }
-article.art .body h2 { text-align: center; margin-top: 44px; }
+article.art .body h2 { margin-top: 44px; }

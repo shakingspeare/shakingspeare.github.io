@@ -15,7 +15,7 @@
   <meta property="og:description" content="{{ page.excerpt_text | default: site.description }}">
   <meta property="og:url" content="{{ page.url | absolute_url }}">
   {% if page.cover %}<meta property="og:image" content="{{ page.cover | absolute_url }}">{% endif %}
-  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}?v=20261219">
+  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}?v=20261219b">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -39,7 +39,7 @@
         "description": "A young writer from South Korea who writes stories and poems. Erin Rowling is a pen name, in honor of her favorite writer, J.K. Rowling.",
         "url": "{{ site.url }}/about/",
         "nationality": { "@type": "Country", "name": "South Korea" }
-      }{% if page.layout == "story" %},
+      }{% if page.counter %},
       {
         "@type": "BlogPosting",
         "headline": {{ page.title | jsonify }},
@@ -83,7 +83,7 @@
     </footer>
   </div>
   <script src="{{ '/counter.js' | relative_url }}"></script>
-  {% if page.layout == "story" %}<script>setupStory("{{ page.counter }}");</script>{% endif %}
+  {% if page.counter %}<script>setupStory("{{ page.counter }}");</script>{% endif %}
   {% if page.home %}<script>setupCards();</script>{% endif %}
 </body>
 </html>
