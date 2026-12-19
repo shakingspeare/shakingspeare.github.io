@@ -15,7 +15,7 @@ excerpt_text: What people wear, eat, and do in Pittsburgh, all on one big poster
 <div class="pz-row">
 <a href="{{ '/images/pittsburgh-poster/clothes.jpg' | relative_url }}" target="_blank"><img src="{{ '/images/pittsburgh-poster/clothes.jpg' | relative_url }}" alt="Handwritten section: Clothes Throughout the Year" loading="lazy"></a>
 <div class="pz-text">
-<p>Since Pittsburgh is in the temperate zone with all 4 seasons, there are variety of clothes to wear to be comfortable. Because summer is hot and humid, people usually wear light weight shirts, shorts, and comfy shoes. During autumn, since it's the start of the fall, people wear some clothes that help people stay warm when the temperature falls which are jackets (light jackets), and sweaters. In winter, people wear coats, hats, gloves, and boots. People can also wear other clothing that are used at special outdoor activities.</p>
+<p>Since Pittsburgh is in the temperate zone with all 4 seasons, there are variety of clothes to wear to be comfortable. Because summer is hot and humid, people usually wear lightweight shirts, shorts, and comfy shoes. During autumn, since it's the start of the fall, people wear some clothes that help people stay warm when the temperature falls which are jackets (light jackets), and sweaters. In winter, people wear coats, hats, gloves, and boots. People can also wear other clothing that is used at special outdoor activities.</p>
 <p>As you can see, people wear different clothes in all 4 seasons to stay safe, warm, or cool, and stay comfortable in Pittsburgh.</p>
 </div>
 </div>
@@ -39,8 +39,8 @@ excerpt_text: What people wear, eat, and do in Pittsburgh, all on one big poster
 <div class="pz-row">
 <a href="{{ '/images/pittsburgh-poster/activities.jpg' | relative_url }}" target="_blank"><img src="{{ '/images/pittsburgh-poster/activities.jpg' | relative_url }}" alt="Handwritten section: Activities" loading="lazy"></a>
 <div class="pz-text">
-<p>Pittsburgh has its own popular fun activities to do in different seasons. Some public spaces have become spaces for people to relax such as parks, trails, neighborhoods, etc. Because summer and spring makes it humid and hot, people often cycle beside the river, kayak, paddling, relax, and play in green places.</p>
-<p>Another activity is watching a football game. It usually starts in September to January. On a football day in Pittsburgh, people wear uniforms, or black and gold. Fans wave yellow towels or piece of cloth.</p>
+<p>Pittsburgh has its own popular fun activities to do in different seasons. Some public spaces have become spaces for people to relax such as parks, trails, neighborhoods, etc. Because summer and spring make it humid and hot, people often cycle beside the river, kayak, paddling, relax, and play in green places.</p>
+<p>Another activity is watching a football game. It usually starts in September to January. On a football day in Pittsburgh, people wear uniforms, or black and gold. Fans wave yellow towels or pieces of cloth.</p>
 <p>As you can see, the activities in Pittsburgh are times to spend with families and friends.</p>
 <a class="pz-pics" href="{{ '/images/pittsburgh-poster/activities-pics.jpg' | relative_url }}" target="_blank"><img src="{{ '/images/pittsburgh-poster/activities-pics.jpg' | relative_url }}" alt="The stadium picture on the poster with Erin's note: people waving yellow and black cloths in a football game" loading="lazy"></a>
 <p class="cap">People waving yellow &amp; black cloths in a football game.</p>
@@ -53,8 +53,8 @@ excerpt_text: What people wear, eat, and do in Pittsburgh, all on one big poster
 <div class="pz-row">
 <a href="{{ '/images/pittsburgh-poster/landscape.jpg' | relative_url }}" target="_blank"><img src="{{ '/images/pittsburgh-poster/landscape.jpg' | relative_url }}" alt="Handwritten section: Landscape and landmarks" loading="lazy"></a>
 <div class="pz-text">
-<p>Pittsburgh's landmark/scape makes Pittsburgh cool and interesting to visit and look! One of the most popular landmark is the Independence Hall in Philadelphia. "In 1776, representatives from the colonies crowded in Philadelphia." They approved a document explaining why they wanted separation from Great Britain.</p>
-<p>Another popular landmark/scape is the Appalachian mountain. "It stretches much of Pennsylvania." This mountain have round tops covered with multiple trees. Between, there are valleys where rivers flow and some people built towns and live.</p>
+<p>Pittsburgh's landmark/scape makes Pittsburgh cool and interesting to visit and look! One of the most popular landmarks is the Independence Hall in Philadelphia. "In 1776, representatives from the colonies crowded in Philadelphia." They approved a document explaining why they wanted separation from Great Britain.</p>
+<p>Another popular landmark/scape is the Appalachian mountain. "It stretches much of Pennsylvania." This mountain has round tops covered with multiple trees. Between, there are valleys where rivers flow and some people built towns and live.</p>
 <p>The last landmark is the Strip District. It's beside the Allegheny River. It has grocery stores, shops etc. Visitors can eat food similar to Italian, Polish, Asian, and many other countries and cultures.</p>
 <p>Pennsylvania has multiples of landmark/scape which makes it popular and cool.</p>
 </div>
