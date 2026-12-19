@@ -373,3 +373,29 @@ article h1,
 
 footer.site p { margin: 0; }
 footer.site .rights { margin-top: 6px; font-size: 0.85em; opacity: 0.8; }
+
+/* ── Poster pages: 포스터가 주인공. 피츠버그의 검정과 금색 ───────────────── */
+.tag.poster { background: #1d1b22; color: #ffc72c; }
+article.poster { border-top: 8px solid #ffc72c; }
+article.poster .title-art { display: block; width: min(100%, 460px); margin: 6px auto 2px; border-radius: 14px; transform: rotate(-1.2deg); box-shadow: var(--shadow); }
+article.poster h1 { text-align: center; font-size: clamp(22px, 4.4vw, 30px); margin-top: 16px; }
+article.poster .byline, article.poster .lang-switch, article.poster .reactions.top { justify-content: center; text-align: center; }
+.poster-hero { margin: 26px -10px 8px; }
+.poster-hero img { width: 100%; border-radius: 14px; border: 6px solid #1d1b22; box-shadow: var(--shadow); display: block; }
+.poster-hero figcaption { text-align: center; color: var(--muted); font-size: 15px; margin-top: 10px; }
+.pz { margin: 44px 0 0; }
+article .body .pz h2 { font-family: 'Sniglet', 'Fredoka', sans-serif; font-size: clamp(24px, 4.6vw, 32px); letter-spacing: 0.02em; text-transform: uppercase; margin: 0 0 14px; color: var(--c, var(--text)); border: 0; padding: 0; }
+.pz-row { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 22px; align-items: start; }
+.pz-row a { display: block; }
+.pz-row a img { width: 100%; margin: 0; border-radius: 10px; box-shadow: var(--shadow); transform: rotate(-1deg); transition: transform 0.2s; }
+.pz:nth-of-type(even) .pz-row a img { transform: rotate(1deg); }
+.pz-row a:hover img { transform: rotate(0) scale(1.01); }
+.pz-text p { margin: 0 0 1em; }
+.pz-row a.pz-pics { margin: 6px 0 0; }
+.pz-row a.pz-pics img { transform: rotate(1deg); border-radius: 10px; }
+.pz-text .cap { font-size: 15px; color: var(--muted); text-align: center; font-style: italic; margin: 8px 0 0; line-height: 1.5; }
+.pz-fact { margin: 48px 0 0; text-align: center; }
+.pz-fact img { width: min(100%, 620px); border-radius: 14px; box-shadow: var(--shadow); margin: 0 auto; display: block; }
+.pz-fact p { background: #1d1b22; color: #ffc72c; font-family: 'Fredoka', sans-serif; font-weight: 600; display: inline-block; padding: 12px 20px; border-radius: 999px; margin: 18px 0 0; }
+.pz-note { font-size: 14px; color: var(--muted); font-style: italic; }
+@media (max-width: 640px) { .pz-row { grid-template-columns: 1fr; } .pz-row a img { max-width: 440px; margin: 0 auto; } }
