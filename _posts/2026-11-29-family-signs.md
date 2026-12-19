@@ -5,7 +5,7 @@ title_ko: 우리 가족을 위한 간판 두 개
 kind: Art
 counter: family-signs
 cover: /images/family-signs/cafe-drawing.jpg
-excerpt_text: Two hand-drawn signs where every letter is a little picture. A donut for an O, two pencils for an A, and a house hiding in HOME.
+excerpt_text: Two hand-drawn signs where every letter is a little picture.
 ---
 
 <h2>The Cafe Sign</h2>
