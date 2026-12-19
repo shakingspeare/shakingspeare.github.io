@@ -13,7 +13,7 @@ excerpt_text: What people wear, eat, and do in Pittsburgh, all on one big poster
 <section class="pz" style="--c:#6a9a12">
 <h2>Clothes Throughout the Year</h2>
 <div class="pz-row">
-<a href="{{ '/images/pittsburgh-poster/clothes.jpg' | relative_url }}" target="_blank"><img src="{{ '/images/pittsburgh-poster/clothes.jpg' | relative_url }}" alt="Handwritten section: Clothes Throughout the Year" loading="lazy"></a>
+<a href="{{ '/images/pittsburgh-poster/cloths.jpg' | relative_url }}" target="_blank"><img src="{{ '/images/pittsburgh-poster/cloths.jpg' | relative_url }}" alt="Handwritten section: Clothes Throughout the Year" loading="lazy"></a>
 <div class="pz-text">
 <p>Since Pittsburgh is in the temperate zone with all 4 seasons, there are variety of clothes to wear to be comfortable. Because summer is hot and humid, people usually wear lightweight shirts, shorts, and comfy shoes. During autumn, since it's the start of the fall, people wear some clothes that help people stay warm when the temperature falls which are jackets (light jackets), and sweaters. In winter, people wear coats, hats, gloves, and boots. People can also wear other clothing that is used at special outdoor activities.</p>
 <p>As you can see, people wear different clothes in all 4 seasons to stay safe, warm, or cool, and stay comfortable in Pittsburgh.</p>
