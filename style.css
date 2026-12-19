@@ -399,3 +399,15 @@ article .body .pz h2 { font-family: 'Sniglet', 'Fredoka', sans-serif; font-size:
 .pz-fact p { background: #1d1b22; color: #ffc72c; font-family: 'Fredoka', sans-serif; font-weight: 600; display: inline-block; padding: 12px 20px; border-radius: 999px; margin: 18px 0 0; }
 .pz-note { font-size: 14px; color: var(--muted); font-style: italic; }
 @media (max-width: 640px) { .pz-row { grid-template-columns: 1fr; } .pz-row a img { max-width: 440px; margin: 0 auto; } }
+
+/* ── Art pages: 그림이 주인공 ─────────────────────────────── */
+.tag.art { background: var(--pink); }
+article.art { border-top: 8px solid var(--pink); }
+article.art h1 { text-align: center; }
+article.art .byline, article.art .lang-switch, article.art .reactions.top { justify-content: center; text-align: center; }
+.art-piece { margin: 34px -10px 0; }
+.art-piece a { display: block; }
+.art-piece img { width: 100%; display: block; border-radius: 14px; box-shadow: var(--shadow); background: #fff; }
+.art-piece figcaption { text-align: center; color: var(--muted); font-size: 15px; font-style: italic; margin-top: 10px; }
+.art-piece.tilt-l img { transform: rotate(-0.8deg); } .art-piece.tilt-r img { transform: rotate(0.8deg); }
+article.art .body h2 { text-align: center; margin-top: 44px; }
